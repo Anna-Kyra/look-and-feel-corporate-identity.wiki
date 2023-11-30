@@ -1,5 +1,7 @@
 De presentaties van de sprintreview van sprint 4 heeft fysiek plaatsgevonden in het FDND gebouw op 30 november. Iedereen heeft één voor één hun project prototype/code laten zien aan de opdrachtgever. Ik had mijn wireflow en figma prototype gepresenteerd, omdat mijn code nog niet af was want ik had veel aandacht besteed met codes in de deeltaak 'stuleguide'. Had alleen nog een lay-out met mijn code, en ik weet al hoe ik die lay-out al kan verbeteren :). Iedereen heef individueel aan dit project gewerkt.
 
+figma link:
+
 ### Algemene feedback
 * Website met highly rated in stakeholders en daaronder subsecties van bijvoorbeeld suppliers, customers etc. (geen personen) 
 * Doe je een uitwerking van een vragenlijst/data, dan moet je het volledig uitwerken met formules. 
