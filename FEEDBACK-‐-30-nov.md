@@ -26,7 +26,7 @@ figma link: https://www.figma.com/proto/ufVT07LCxFvkIZvxLI2J3G/Hand---Footprint?
 * Ontwerp ziet er goed uit
 * Bij de breakdown meer onderscheid maken aan de handprint en voetprint
 
-### Vergelijking met de 2 sprintreviews:
+# Vergelijking met de 2 sprintreviews:
 * Het design is niet zo chaotisch meer, en daar is Michel er mee eens.
 * Heb voor deze sprint maar 1 echte aandachtspunt: Bij de individuele stakeholder pagina's de echte klanten, medewerkers, leveranciers, etc. benoemen.
 * Michel is nu 3 weken van te voren uitgenodigd ipv een dag van ter voren.
