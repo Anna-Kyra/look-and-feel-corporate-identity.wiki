@@ -12,3 +12,4 @@ figma link: https://www.figma.com/proto/ufVT07LCxFvkIZvxLI2J3G/Hand---Footprint?
 ### Mijn feedback
 * Bij de individuele stakeholder pagina's de echte klanten, medewerkers, leveranciers, etc. benoemen.
 * Bij de vragenlijst niet algemene stakeholders.
+
