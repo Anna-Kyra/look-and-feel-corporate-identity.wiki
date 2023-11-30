@@ -4,4 +4,4 @@
 ### [4. Integreren](https://github.com/Anna-Kyra/look-and-feel-corporate-identity/wiki/4.-Integreren)
 ### [5. Testen](https://github.com/Anna-Kyra/look-and-feel-corporate-identity/wiki/5.-Testen)
 
-#### [FEEDBACK - 30 nov](https://github.com/Anna-Kyra/look-and-feel-corporate-identity/wiki/FEEDBACK-%E2%80%90-30-nov)
+### [FEEDBACK - 30 nov](https://github.com/Anna-Kyra/look-and-feel-corporate-identity/wiki/FEEDBACK-%E2%80%90-30-nov)
